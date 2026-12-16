@@ -1,5 +1,5 @@
 streamlit
-chromadb
+chromadb==1.5.9
 sentence-transformers
 rank-bm25
 google-genai
